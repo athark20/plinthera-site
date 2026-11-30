@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nuha | A cloud PC by the hour | Plinthera</title>
+<meta name="description" content="Nuha is a cloud PC for gamers and creators in the UAE: a full Windows PC with an NVIDIA graphics card, streamed to the laptop you already own and paid for by the hour. In development, from Plinthera.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0C0A12">
+<link rel="canonical" href="https://plinthera.com/nuha/">
+<link rel="preload" href="/assets/nuha/fonts/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/nuha/fonts/space-grotesk-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/assets/nuha/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/nuha/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Plinthera">
+<meta property="og:title" content="Nuha | A cloud PC by the hour">
+<meta property="og:description" content="A full Windows PC with an NVIDIA graphics card, streamed to the laptop you already own. For gamers and creators in the UAE. In development.">
+<meta property="og:url" content="https://plinthera.com/nuha/">
+<meta property="og:image" content="https://plinthera.com/assets/nuha/og-nuha.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nuha | A cloud PC by the hour">
+<meta name="twitter:description" content="A full Windows PC with an NVIDIA graphics card, streamed to the laptop you already own. For gamers and creators in the UAE. In development.">
+<meta name="twitter:image" content="https://plinthera.com/assets/nuha/og-nuha.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Nuha","serviceType":"Cloud PC","url":"https://plinthera.com/nuha/","description":"A pay-per-hour cloud PC for gamers and creators in the UAE: a full Windows PC with an NVIDIA graphics card, streamed to the customer's own laptop.","image":"https://plinthera.com/assets/nuha/og-nuha.png","areaServed":{"@type":"Country","name":"United Arab Emirates"},"provider":{"@type":"Organization","name":"Plinthera","url":"https://plinthera.com/"}}</script>
+<style>@font-face{font-family:"Space Grotesk";src:url("/assets/nuha/fonts/space-grotesk-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("/assets/nuha/fonts/space-grotesk-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap}
+:root{
+  --ink:#0C0A12;--white:#FFFFFF;--mist:#CFC9DE;--dim:#9A93B0;
+  --orange:#FF5A1F;--purple:#6D28D9;--violet:#8B5CF6;--line:#2A2340;
+  --pad:clamp(20px,5vw,56px);--measure:34rem;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--mist);font:400 1.0625rem/1.6 "Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--white);text-decoration-line:underline;text-decoration-color:var(--violet);text-decoration-thickness:2px;text-underline-offset:.22em}
+a:hover{text-decoration-color:var(--orange)}
+:focus-visible{outline:3px solid var(--violet);outline-offset:4px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:12px;background:var(--white);color:var(--ink);padding:10px 14px;border-radius:8px;font-weight:700;text-decoration:none;z-index:5}
+.skip:focus{left:var(--pad)}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:var(--pad)}
+
+.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:24px}
+.brand{display:block;line-height:0}
+.brand svg{display:block;height:30px;width:auto}
+.parent{font-size:.9375rem;color:var(--mist)}
+
+.hero{display:grid;gap:clamp(40px,7vw,80px);align-items:center;padding-block:clamp(36px,7vw,92px) clamp(64px,9vw,128px)}
+h1{margin:0;color:var(--white);font-weight:700;font-size:clamp(2.5rem,10.5vw,5.25rem);line-height:.97;letter-spacing:-.035em}
+.lead{margin:clamp(22px,3vw,32px) 0 0;max-width:var(--measure);font-size:clamp(1.125rem,1.7vw,1.3125rem);line-height:1.5}
+.actions{margin:clamp(28px,4vw,40px) 0 0}
+.btn{display:inline-block;background:var(--orange);color:var(--ink);font-weight:700;font-size:1.0625rem;line-height:1.2;text-decoration:none;padding:17px 28px;border-radius:999px;transition:background-color .15s ease}
+.btn:hover{background:#FF7A47}
+.status{margin:18px 0 0;font-size:.9375rem;color:var(--dim)}
+.clock{width:100%;max-width:430px}
+.clock svg{display:block;width:100%;height:auto}
+.hand{transform-box:fill-box;transform-origin:center}
+
+.row{border-top:1px solid var(--line);padding-block:clamp(48px,7vw,88px);display:grid;gap:28px}
+h2{margin:0;color:var(--white);font-size:clamp(1.5rem,3vw,2rem);font-weight:700;letter-spacing:-.02em;line-height:1.1}
+h3{margin:0 0 10px;color:var(--white);font-size:1.1875rem;font-weight:700;letter-spacing:-.01em}
+.pair{display:grid;gap:36px}
+.row p{margin:0;max-width:var(--measure)}
+
+footer{border-top:1px solid var(--line);padding-block:36px 56px;color:var(--dim);font-size:.9375rem}
+footer p{margin:0 0 10px;max-width:44rem}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 28px;margin-bottom:18px}
+footer a{color:var(--mist)}
+
+@media (min-width:720px){
+  .pair{grid-template-columns:1fr 1fr;gap:56px}
+}
+@media (min-width:900px){
+  .hero{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr)}
+  h1{font-size:clamp(3rem,6.6vw,5.25rem)}
+  .clock{justify-self:end}
+  .row{grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .hand{animation:tick 1.5s .5s both}
+}
+/* the hand moves on by one hour, from 10 to 11, and comes to rest as the N's diagonal */
+@keyframes tick{
+  0%,46%{transform:rotate(-30deg);animation-timing-function:cubic-bezier(.3,1.7,.5,1)}
+  72%,100%{transform:rotate(0deg)}
+}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="wrap bar">
+  <a class="brand" href="/nuha/" aria-label="Nuha"><svg viewBox="0 0 1340.65 409.14" aria-hidden="true" focusable="false"><path d="M0 0 L74.29 0 L74.29 400 L0 400 Z M230.94 0 L305.23 0 L305.23 400 L230.94 400 Z" fill="#FFFFFF"/><path d="M0 0 L74.29 0 L305.23 400 L230.94 400 Z M169.98 200 a17.37 17.37 0 1 0 -34.74 0 a17.37 17.37 0 1 0 34.74 0 Z" fill="#FF5A1F" fill-rule="evenodd"/><path d="M482.94 404.57Q449.8 404.57 424.94 389.43Q400.08 374.29 386.37 347.43Q372.65 320.57 372.65 285.71V116.57H444.65V280Q444.65 312 460.37 328Q476.08 344 505.23 344Q538.37 344 556.65 322Q574.94 300 574.94 260.57V116.57H646.94V400H576.08V362.86H565.8Q558.94 377.14 540.08 390.86Q521.23 404.57 482.94 404.57ZM718.94 400V0H790.94V151.43H801.23Q805.8 142.29 815.51 133.14Q825.23 124 841.51 118Q857.8 112 882.94 112Q916.08 112 940.94 127.14Q965.8 142.29 979.51 168.86Q993.23 195.43 993.23 230.86V400H921.23V236.57Q921.23 204.57 905.51 188.57Q889.8 172.57 860.65 172.57Q827.51 172.57 809.23 194.57Q790.94 216.57 790.94 256V400ZM1150.94 408Q1120.65 408 1096.65 397.43Q1072.65 386.86 1058.65 366.57Q1044.65 346.29 1044.65 317.14Q1044.65 288 1058.65 268.29Q1072.65 248.57 1097.51 238.57Q1122.37 228.57 1154.37 228.57H1232.08V212.57Q1232.08 192.57 1219.51 179.71Q1206.94 166.86 1179.51 166.86Q1152.65 166.86 1139.51 179.14Q1126.37 191.43 1122.37 210.86L1056.08 188.57Q1062.94 166.86 1078.08 148.86Q1093.23 130.86 1118.65 119.71Q1144.08 108.57 1180.65 108.57Q1236.65 108.57 1269.23 136.57Q1301.8 164.57 1301.8 217.71V323.43Q1301.8 340.57 1317.8 340.57H1340.65V400H1292.65Q1271.51 400 1257.8 389.71Q1244.08 379.43 1244.08 362.29V361.71H1233.23Q1230.94 368.57 1222.94 379.71Q1214.94 390.86 1197.8 399.43Q1180.65 408 1150.94 408ZM1163.51 349.71Q1193.8 349.71 1212.94 332.86Q1232.08 316 1232.08 288V282.29H1159.51Q1139.51 282.29 1128.08 290.86Q1116.65 299.43 1116.65 314.86Q1116.65 330.29 1128.65 340Q1140.65 349.71 1163.51 349.71Z" fill="#FFFFFF"/></svg></a>
+  <a class="parent" href="/">A Plinthera product</a>
+</header>
+
+<main id="main">
+
+<section class="wrap hero" aria-labelledby="nuha-h1">
+  <div class="copy">
+    <h1 id="nuha-h1">A powerful PC,<br>by the hour.</h1>
+    <p class="lead">Nuha is a cloud PC for gamers and creators in the UAE. A full Windows PC with an NVIDIA graphics card runs in a data centre and streams to the laptop you already own. You pay for the hours you use it.</p>
+    <p class="actions"><a class="btn" href="mailto:hello@plinthera.com?subject=Nuha%20early%20access">Email us for early access</a></p>
+    <p class="status">In development. Opening first in the UAE.</p>
+  </div>
+  <div class="clock"><svg viewBox="0 0 1000 1000" role="img" aria-labelledby="tile-t"><title id="tile-t">The Nuha symbol: a letter N whose diagonal is a clock hand</title><rect width="1000" height="1000" rx="225" fill="#6D28D9"/><g fill="#FFFFFF" fill-opacity=".3"><rect x="494" y="46" width="12" height="44" rx="6" transform="rotate(0 500 500)"/><rect x="494" y="46" width="12" height="44" rx="6" transform="rotate(30 500 500)"/><rect x="494" y="46" width="12" height="44" rx="6" transform="rotate(60 500 500)"/><rect x="494" y="46" width="12" height="44" rx="6" transform="rotate(90 500 500)"/><rect x="494" y="46" width="12" height="44" rx="6" transform="rotate(120 500 500)"/><rect x="494" y="46" width="12" height="44" rx="6" transform="rotate(150 500 500)"/><rect x="494" y="46" width="12" height="44" rx="6" transform="rotate(180 500 500)"/><rect x="494" y="46" width="12" height="44" rx="6" transform="rotate(210 500 500)"/><rect x="494" y="46" width="12" height="44" rx="6" transform="rotate(240 500 500)"/><rect x="494" y="46" width="12" height="44" rx="6" transform="rotate(270 500 500)"/><rect x="494" y="46" width="12" height="44" rx="6" transform="rotate(300 500 500)"/><rect x="494" y="46" width="12" height="44" rx="6" transform="rotate(330 500 500)"/></g><path d="M271.08 200 L382.51 200 L382.51 800 L271.08 800 Z M617.49 200 L728.92 200 L728.92 800 L617.49 800 Z" fill="#FFFFFF"/><path class="hand" d="M271.08 200 L382.51 200 L728.92 800 L617.49 800 Z M526.05 500 a26.05 26.05 0 1 0 -52.11 0 a26.05 26.05 0 1 0 52.11 0 Z" fill="#FF5A1F" fill-rule="evenodd"/></svg></div>
+</section>
+
+<section class="wrap" aria-labelledby="who-h">
+  <div class="row">
+    <h2 id="who-h">Who it is for</h2>
+    <div class="pair">
+      <div>
+        <h3>Gamers</h3>
+        <p>Play PC games your laptop can&rsquo;t run on its own, using the game libraries you already have.</p>
+      </div>
+      <div>
+        <h3>Creators</h3>
+        <p>Edit video, build 3D scenes and run AI image tools on a graphics card you rent only when a job needs it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="how-h">
+  <div class="row">
+    <h2 id="how-h">How it works</h2>
+    <p>The PC runs in a data centre and sends its screen to your laptop over the internet, the way a video call sends a face. Your keyboard, mouse and controller work as if the PC were on your desk. All you need is a laptop and a steady connection.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Nuha is a product of <a href="/">Plinthera</a>, an AI and cloud company in Pune, India.</p>
+    <p class="links"><a href="mailto:hello@plinthera.com">hello@plinthera.com</a><a href="/privacy.html">Privacy notice</a></p>
+    <p>&copy; 2026 Plinthera. Windows is a trademark of Microsoft Corporation and NVIDIA is a trademark of NVIDIA Corporation. Nuha is not affiliated with either company.</p>
+  </div>
+</footer>
+</body>
+</html>

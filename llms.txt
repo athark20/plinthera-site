@@ -5,7 +5,7 @@
 ## Pages
 
 - [Plinthera](https://plinthera.com/): AI and cloud training, AI transformation and development, and cloud consulting and development for teams in India, the UAE and beyond.
-- [NuhaCloud](https://plinthera.com/nuha/): Cloud gaming for the UAE: a Windows gaming PC in the cloud with NVIDIA graphics, running in a UAE data centre and streamed to the player's own laptop or desktop browser. Players sign in to Steam, Epic Games or any PC launcher and play the games they already own. Paid by the hour in dirhams, billed by the minute, with no subscription. In early access.
+- [NuhaCloud](https://nuhacloud.ae/): Cloud gaming for the UAE: a Windows gaming PC in the cloud with NVIDIA graphics, running in a UAE data centre and streamed to the player's own laptop or desktop browser. Players sign in to Steam, Epic Games or any PC launcher and play the games they already own. Paid by the hour in dirhams, billed by the minute, with no subscription. In early access.
 - [AgentPermit](https://plinthera.com/agentpermit/): Checks each action an AI agent tries before it runs: allow, ask a named person or deny, with a signed receipt for every decision. Runs in the customer's own Azure tenant and is built for Copilot Studio.
 - [Privacy notice](https://plinthera.com/privacy.html): What Plinthera collects through plinthera.com and NuhaCloud, why, how long it is kept, and how to have it corrected or deleted.
 

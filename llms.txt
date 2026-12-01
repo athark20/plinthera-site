@@ -1,0 +1,13 @@
+# Plinthera
+
+> Plinthera builds cloud software. Its consumer product, Nuha, is cloud gaming for the United Arab Emirates.
+
+## Nuha: cloud gaming in the UAE
+
+- [Nuha](https://plinthera.com/nuha/): A Windows gaming PC in the cloud with NVIDIA graphics, running in a UAE data centre and streamed to the player's own laptop or desktop browser. Players install the PC games they already own from Steam, Epic Games or other launchers. Paid by the hour in dirhams (AED), billed by the minute, with no subscription. Currently in early access.
+
+## Other pages
+
+- [Plinthera](https://plinthera.com/): Company home page.
+- [AgentPermit](https://plinthera.com/agentpermit/): Enforcement and evidence gateway for AI agents.
+- [Privacy notice](https://plinthera.com/privacy.html)
